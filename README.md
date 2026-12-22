@@ -74,3 +74,7 @@ PR title format:
 - User-impact judgment and prioritization
 - Practical runbook quality
 - Reusability and safety of your workflow abstraction
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
